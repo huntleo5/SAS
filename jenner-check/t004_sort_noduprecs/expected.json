@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-21T06:35:00Z",
+  "_captured_run_id": "r_8847c8923acb48edbe73fb8290960a4f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 3 duplicate observations were output to DUPOUT dataset.",
+    "NOTE: 3 duplicate observations were deleted.",
+    "NOTE: Wrote park_clean (6 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 6 observations printed, 3 variables",
+    "NOTE: PROC PRINT completed: 3 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

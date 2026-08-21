@@ -1,0 +1,14 @@
+
+  Obs               Park  State    Acres
+    1  Death Valley       CA     3373063
+    2  Denali             AK     4740912
+    3  Everglades         FL     1508538
+    4  Glacier Bay        AK     3223384
+    5  Wrangell-St Elias  AK     8323148
+    6  Yellowstone        WY     2219791
+
+  Obs          Park  State    Acres
+    1  Death Valley  CA     3373063
+    2  Everglades    FL     1508538
+    3  Yellowstone   WY     2219791
+

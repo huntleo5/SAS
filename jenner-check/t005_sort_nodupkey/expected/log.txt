@@ -1,0 +1,19 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA eu_occ
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote eu_occ (10 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=eu_occ
+
+NOTE: 6 duplicate observations were deleted.
+NOTE: Read 10 rows from eu_occ.
+NOTE: Wrote countrylist (4 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=countrylist
+
+NOTE: PROC PRINT completed: 4 observations printed, 2 variables

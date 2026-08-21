@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_qb_stats",
+  "source_file": "SAS Quarterback Statistics.sas",
+  "source_blob_sha": "872b598dc57c98a4d225ded971207fdce90a3036",
+  "source_commit": "e0ee34f55dc6b45a2cb617ec3eba7f62d7fdb71e",
+  "notes": "Original reads pg1.totalqb via LIBNAME pointed at a local course data folder (/home/huntleo/EPG194/data). Substituted an inline DATALINES totalqb dataset with the same named columns (PASS.EFF, COM.PERCENT, PASS.TD, PASS.YDS, INT) built from realistic 2023 NCAA QB passing stats so the original PROC PRINT / PROC CORR / PROC SGPLOT (x4 scatter) / PROC REG logic runs unmodified. ODS RTF output path made relative."
+}

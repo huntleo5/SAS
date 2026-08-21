@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_freq_sgplot",
+  "source_file": "proc freq with sgplot.sas",
+  "source_blob_sha": "27192ba113748ca50c6d27875aab8d02f471bd36",
+  "source_commit": "e0ee34f55dc6b45a2cb617ec3eba7f62d7fdb71e",
+  "notes": "Original reads pg1.np_species (Species_ID, Category) and pg1.np_codelookup (Type, Region) via LIBNAME. Substituted DSD pipe-delimited inline DATALINES with the same column names covering National Park Service species categories and park types/regions, so the original PROC FREQ (x2, incl. crosstab) and PROC SGPLOT hbar logic run unmodified, including the script's own double-quoted \"%Other%\" LIKE pattern (produces the documented SAS MERROR-style 'Apparent invocation of macro OTHER not resolved' warning -- authentic to the source, not a substitution artifact) and its pre-existing unterminated-quote typo in Question 2's second IN-list ('National Monument,\\n...National Park' collapses to one string) -- preserved verbatim from the original rather than silently fixed."
+}
