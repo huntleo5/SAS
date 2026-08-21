@@ -1,0 +1,89 @@
+                                        2023 NCAA Quarterback Passing Statistics
+
+
+  Obs    Player           Team  COM.PERCENT  PASS.EFF  PASS.TD  PASS.YDS  INT
+    1  Williams  Washington            72.4     187.5       35      4327    6
+    2  Nix       Oregon                74.2     174.7       45      3592    3
+    3  Milroe    Alabama               61.7     156.5       26      2755   11
+    4  Daniels   LSU                   72.2     199.3       40      3812    4
+    5  McCarthy  Michigan              71.5     172.1       22      2991    4
+    6  Penix     Washington            65.4     172.2       36      4903    9
+    7  Leonard   Duke                  65.1     148.7       23      3526   15
+    8  Ewers     Texas                 69.4     168.7       22      3479    9
+    9  Rattler   SouthCarolina         65.4     145.4       19      3186   10
+   10  Maiava    Fresno                66.9     146.3       20      3157    9
+   11  Plumlee   Tulane                64.2     142.5       22      2837    8
+   12  Klubnik   Clemson               65.5     143.9       19      2967   13
+   13  Beck      Georgia               63.6     136.3       24      3538   15
+   14  Hartman   NotreDame             62.9     138.9       24      2689   11
+   15  Bazelak   Missouri              60.2     121.4       12      2158   12
+
+                    Passing Statistic Correlation Coefficients as They Relate to Passing Efficiency
+
+                    The CORR Procedure
+                           1 Variables:    PASS.EFF
+                    Simple Statistics
+Variable         N      Mean   Std Dev       Sum   Minimum   Maximum
+--------  --------  --------  --------  --------  --------  --------
+PASS.EFF           15   156.96000   21.30100   2354.40000   121.40000   199.30000
+COM.PERCENT        15    66.70667    4.26187   1000.60000    60.20000    74.20000
+PASS.EFF           15   156.96000   21.30100   2354.40000   121.40000   199.30000
+PASS.TD            15    25.93333    8.99577    389.00000    12.00000    45.00000
+PASS.YDS           15  3327.80000  682.88299  49917.00000  2158.00000  4903.00000
+INT                15     9.26667    3.78845    139.00000     3.00000    15.00000
+   Pearson Correlation Coefficients, N = 15
+          Prob > |r| under H0: Rho=0
+            PASS.EFF
+--------  --------
+COM.PERCENT   0.84079
+            <.0001
+PASS.EFF   1.00000
+              .
+PASS.TD    0.79912
+            0.0004
+PASS.YDS   0.68292
+            0.0050
+INT       -0.75417
+            0.0012
+                           Scatterplot of Passing Efficiency Rating vs. Completion Percentage
+
+                         Scatterplot of Passing Efficiency Rating vs. Passing Touchdowns Thrown
+
+                           Scatterplot of Passing Efficiency Rating vs. Passing Yards Thrown
+
+                           Scatterplot of Passing Efficiency Rating vs. Interceptions Thrown
+
+                                                  Regression Analysis
+
+                                                   The REG Procedure                                                    
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: PASS.EFF                                              
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   3      5340.98252   1780.32751     19.37    0.0001
+Error                  11      1011.27348     91.93395                    
+Corrected Total        14      6352.25600                                 
+
+Root MSE           9.58822    R-Square            0.8408
+Dependent Mean     156.96000    Adj R-Sq            0.7974
+Coeff Var          6.10870    AIC              115.73189
+
+                        Parameter Estimates                        
+
+Variable           DF  Estimate  Standard Error   t Value  Pr > |t|
+-----------  --------  --------  --------------  --------  --------
+Intercept           1  27.14607        81.95853      0.33    0.7467
+COM.PERCENT         1   1.59908         1.18641      1.35    0.2048
+INT                 1  -2.15036         1.19264     -1.80    0.0988
+PASS.YDS            1   0.01294         0.00454      2.85    0.0158
+
+              Selection Method: Adjusted R-Sq Selection              
+
+Number in Model  R-Square  Adj R-Sq  Variables in Model              
+---------------  --------  --------  --------------------------------
+              3    0.8408    0.7974  com.percent int pass.yds        
+              4    0.8497    0.7896  com.percent int pass.td pass.yds
+              2    0.8145    0.7836  int pass.yds                    
+              1    0.7069    0.6844  com.percent                     
+

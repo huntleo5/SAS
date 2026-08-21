@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T06:24:00Z",
+  "_captured_run_id": "r_0e7b1fd7e2dc44ad820a5504c9e276f3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote totalqb (15 rows, 7 columns).",
+    "NOTE: PROC PRINT completed: 15 observations printed, 7 variables",
+    "NOTE: PROC REG: processed 1 job(s) in batch",
+    "NOTE: PROC REG ODS Graphics generated."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "Invalid data"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

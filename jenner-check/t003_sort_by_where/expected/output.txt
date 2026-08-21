@@ -1,0 +1,11 @@
+
+  Obs  Type        Reg  DayVisits
+    1  NP    Midwest       142000
+    2  NP    Midwest        98000
+    3  NP    Northeast      76000
+    4  NP    Northeast      54000
+    5  NP    Southeast     125000
+    6  NP    Southeast      63000
+    7  NP    West          210000
+    8  NP    West          187000
+

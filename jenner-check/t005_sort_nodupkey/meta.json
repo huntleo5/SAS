@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sort_nodupkey",
+  "source_file": "proc sort and filter.sas",
+  "source_blob_sha": "e32de01ee4de3df9e15471d248151c836959e05c",
+  "source_commit": "e0ee34f55dc6b45a2cb617ec3eba7f62d7fdb71e",
+  "notes": "Original Question 3 reads pg1.eu_occ via LIBNAME and sorts BY Geo Country with NODUPKEY and OUT=countrylist(KEEP=Geo Country) to build a distinct country list. Substituted DSD pipe-delimited inline DATALINES (Geo, Country, Species, OccCount) modeled on EU species-occurrence records, with repeated Geo/Country pairs across different species rows so NODUPKEY has real key-duplicates to collapse; the SORT statement itself is unmodified. Added a trailing PROC PRINT of countrylist (not in the original) so the run produces a visible, checkable distinct list."
+}

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T06:33:00Z",
+  "_captured_run_id": "r_3f43816bf5bf405e93717a22283f444a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote np_summary (10 rows, 3 columns).",
+    "NOTE: Wrote np_sort (8 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

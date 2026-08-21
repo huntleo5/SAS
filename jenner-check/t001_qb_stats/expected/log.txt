@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA totalqb
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote totalqb (15 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to 2023 NCAA Quarterback Passing Statistics.
+NOTE: PROC PRINT data=totalqb
+
+NOTE: PROC PRINT completed: 15 observations printed, 7 variables
+NOTE: Option TITLE changed to Passing Statistic Correlation Coefficients as They Relate to Passing Efficiency.
+NOTE: PROC CORR data=totalqb
+
+NOTE: Option TITLE changed to Scatterplot of Passing Efficiency Rating vs. Completion Percentage.
+NOTE: PROC SGPLOT data=totalqb
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Scatterplot of Passing Efficiency Rating vs. Passing Touchdowns Thrown.
+NOTE: PROC SGPLOT data=totalqb
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+NOTE: Option TITLE changed to Scatterplot of Passing Efficiency Rating vs. Passing Yards Thrown.
+NOTE: PROC SGPLOT data=totalqb
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+NOTE: Option TITLE changed to Scatterplot of Passing Efficiency Rating vs. Interceptions Thrown.
+NOTE: PROC SGPLOT data=totalqb
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot3.svg
+NOTE: Option TITLE changed to Regression Analysis.
+NOTE: PROC REG data=totalqb
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: PROC REG ODS Graphics generated.
+NOTE: ODS RTF: wrote report to /tmp/work/r_0e7b1fd7e2dc44ad820a5504c9e276f3/QBstats.rtf.

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sort_noduprecs",
+  "source_file": "proc sort and filter.sas",
+  "source_blob_sha": "e32de01ee4de3df9e15471d248151c836959e05c",
+  "source_commit": "e0ee34f55dc6b45a2cb617ec3eba7f62d7fdb71e",
+  "notes": "Original Question 2 reads pg1.np_largeparks via LIBNAME and sorts BY _ALL_ with NODUPRECS + DUPOUT='park_dups' to split exact-duplicate rows out. Substituted DSD pipe-delimited inline DATALINES (Park, State, Acres) with 3 deliberately duplicated large-park rows so the NODUPRECS/DUPOUT logic has real duplicates to act on; the SORT statement itself is unmodified. Added trailing PROC PRINTs of park_clean and park_dups (not in the original) so the run produces a visible, checkable split."
+}

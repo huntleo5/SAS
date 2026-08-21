@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sort_by_where",
+  "source_file": "proc sort and filter.sas",
+  "source_blob_sha": "e32de01ee4de3df9e15471d248151c836959e05c",
+  "source_commit": "e0ee34f55dc6b45a2cb617ec3eba7f62d7fdb71e",
+  "notes": "Original Question 1 reads pg1.np_summary via LIBNAME and sorts BY Reg DESCENDING DayVisits with a WHERE Type='NP' filter, writing to np_sort (no printed output). Substituted DSD pipe-delimited inline DATALINES with the same columns (Type, Reg, DayVisits) covering NPS visitation-style records; the SORT statement itself is unmodified. Added a trailing PROC PRINT of np_sort (not in the original) so the run produces a visible, checkable listing of the sorted result."
+}

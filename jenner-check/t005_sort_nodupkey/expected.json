@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-21T06:37:00Z",
+  "_captured_run_id": "r_d647d1116d164c298fe8a2a86e59129f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: 6 duplicate observations were deleted.",
+    "NOTE: Wrote countrylist (4 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
